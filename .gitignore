@@ -1,0 +1,9 @@
+.gradle/
+local.properties
+*.iml
+.idea/
+build/
+app/build/
+__pycache__/
+*.pyc
+.DS_Store
