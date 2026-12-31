@@ -6,7 +6,9 @@ import concurrent.futures
 import datetime
 import json
 import re
+import shutil
 import socket
+import subprocess
 import time
 import urllib.error
 import urllib.parse
@@ -22,19 +24,25 @@ SOURCES = [
     "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8",
     "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8",
     "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+    "https://gist.githubusercontent.com/mrx1123/b97f6274b12e935064b96bb493b78b2d/raw/cctv.m3u",
+    "https://raw.githubusercontent.com/happyyang5/iptv/main/c.m3u",
 ]
 
-USER_AGENT = "TVLiveRebuild-SourceUpdater/1.0"
+USER_AGENT = "TVLiveRebuild-SourceUpdater/1.1"
+SUPPORTED_AUDIO_CODECS = {"aac", "mp3"}
+SUPPORTED_VIDEO_CODECS = {"h264", "hevc"}
 
 
 def parse_args():
     parser = argparse.ArgumentParser(description="更新央视和卫视频道公开源")
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--max-per-channel", type=int, default=3)
-    parser.add_argument("--candidates-per-channel", type=int, default=8)
+    parser.add_argument("--candidates-per-channel", type=int, default=12)
     parser.add_argument("--workers", type=int, default=16)
     parser.add_argument("--timeout", type=float, default=8.0)
-    parser.add_argument("--no-probe", action="store_true", help="只匹配地址，不进行连通性检测")
+    parser.add_argument("--no-probe", action="store_true", help="只匹配地址，不进行连通性和编码检测")
+    parser.add_argument("--ffprobe", default="ffprobe", help="ffprobe 可执行文件路径，默认从 PATH 查找")
+    parser.add_argument("--skip-codec-check", action="store_true", help="跳过编码检测（不推荐，可能重新引入 MP2 等不兼容源）")
     return parser.parse_args()
 
 
@@ -137,7 +145,61 @@ def extract_media_url(playlist_url, body):
     return urllib.parse.urljoin(playlist_url, lines[0])
 
 
-def probe_candidate(candidate, timeout):
+def find_ffprobe(configured_path):
+    if shutil.which(configured_path):
+        return configured_path
+    raise RuntimeError(
+        f"未找到 ffprobe（{configured_path}）。请安装 FFmpeg，或用 --ffprobe 指定 ffprobe 路径。"
+    )
+
+
+def probe_media_codecs(ffprobe_path, media_body):
+    command = [
+        ffprobe_path,
+        "-v", "error",
+        "-show_entries", "stream=codec_type,codec_name",
+        "-of", "json",
+        "pipe:0",
+    ]
+    result = subprocess.run(
+        command,
+        input=media_body,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        timeout=20,
+        check=False,
+    )
+    if result.returncode != 0:
+        detail = result.stderr.decode("utf-8", "replace").strip()
+        raise ValueError(f"ffprobe 无法识别视频分片：{detail[:160]}")
+    streams = json.loads(result.stdout.decode("utf-8", "replace")).get("streams", [])
+    audio_codecs = sorted({stream.get("codec_name", "") for stream in streams if stream.get("codec_type") == "audio"})
+    video_codecs = sorted({stream.get("codec_name", "") for stream in streams if stream.get("codec_type") == "video"})
+    return audio_codecs, video_codecs
+
+
+def resolve_media_segment(playlist_url, playlist_body, timeout):
+    current_url = playlist_url
+    current_body = playlist_body
+    for _ in range(3):
+        media_url = extract_media_url(current_url, current_body)
+        if not media_url:
+            return None
+        media_response = fetch(media_url, timeout, max_bytes=2 * 1024 * 1024, byte_range=True)
+        media_body = media_response["body"]
+        if media_response["status"] not in (200, 206) or not media_body:
+            return None
+        if "text/html" in media_response["content_type"].lower():
+            return None
+        if "#EXTM3U" in media_body[:200].decode("utf-8", "replace"):
+            current_url = media_response["url"]
+            current_body = media_body
+            continue
+        return media_response["url"], media_body
+    return None
+
+
+def probe_candidate(candidate, timeout, ffprobe_path):
     url = candidate["url"].split("|", 1)[0].strip()
     parsed_url = urllib.parse.urlparse(url)
     path = parsed_url.path.lower()
@@ -167,23 +229,34 @@ def probe_candidate(candidate, timeout):
             except ValueError:
                 pass
 
-        media_url = extract_media_url(response["url"], body)
-        if not media_url:
+        media = resolve_media_segment(response["url"], body, timeout)
+        if not media:
             return None
-        media_response = fetch(media_url, timeout, max_bytes=64 * 1024, byte_range=True)
-        media_type = media_response["content_type"].lower()
-        media_body = media_response["body"]
-        if media_response["status"] not in (200, 206) or len(media_body) == 0:
-            return None
-        if "text/html" in media_type:
-            return None
+        media_url, media_body = media
+        audio_codecs, video_codecs = [], []
+        if ffprobe_path:
+            audio_codecs, video_codecs = probe_media_codecs(ffprobe_path, media_body)
+            if not audio_codecs or any(codec not in SUPPORTED_AUDIO_CODECS for codec in audio_codecs):
+                return None
+            if not video_codecs or any(codec not in SUPPORTED_VIDEO_CODECS for codec in video_codecs):
+                return None
 
         return {
             "url": response["url"],
             "elapsed": response["elapsed"],
             "content_type": response["content_type"],
+            "audio_codecs": audio_codecs,
+            "video_codecs": video_codecs,
         }
-    except (urllib.error.URLError, socket.timeout, TimeoutError, ValueError, OSError):
+    except (
+        urllib.error.URLError,
+        socket.timeout,
+        TimeoutError,
+        ValueError,
+        OSError,
+        subprocess.SubprocessError,
+        json.JSONDecodeError,
+    ):
         return None
 
 
@@ -226,6 +299,8 @@ def main():
                     "url": entry["url"],
                     "score": score,
                 })
+        for fallback_url in template.get("fallback_urls", []):
+            matched.append({"name": template["name"], "url": fallback_url, "score": 65})
         for old_url in existing.get(template["id"], {}).get("urls", []):
             matched.append({"name": template["name"], "url": old_url, "score": 60})
         unique = {}
@@ -235,6 +310,10 @@ def main():
         candidates_by_id[template["id"]] = ordered[:args.candidates_per_channel]
 
     probe_results = {}
+    if not args.no_probe and not args.skip_codec_check:
+        ffprobe_path = find_ffprobe(args.ffprobe)
+    else:
+        ffprobe_path = None
     if not args.no_probe:
         jobs = []
         for template in templates:
@@ -242,7 +321,7 @@ def main():
                 jobs.append((template["id"], candidate))
         with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as executor:
             future_map = {
-                executor.submit(probe_candidate, candidate, args.timeout): (channel_id, candidate)
+                executor.submit(probe_candidate, candidate, args.timeout, ffprobe_path): (channel_id, candidate)
                 for channel_id, candidate in jobs
             }
             for future in concurrent.futures.as_completed(future_map):
@@ -268,6 +347,17 @@ def main():
                     urls.append(result["url"])
                 if len(urls) >= args.max_per_channel:
                     break
+        if not args.no_probe:
+            for fallback_url in template.get("fallback_urls", []):
+                if fallback_url in urls:
+                    continue
+                fallback_result = probe_candidate(
+                    {"name": template["name"], "url": fallback_url},
+                    args.timeout,
+                    ffprobe_path,
+                )
+                if fallback_result and len(urls) < args.max_per_channel:
+                    urls.insert(0, fallback_url)
         if urls:
             available_count += 1
         output_channels.append({

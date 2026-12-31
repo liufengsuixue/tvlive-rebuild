@@ -20,6 +20,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: 安装音视频编码检测工具
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
       - name: 更新公开频道源
         run: |
           python tools/update_sources.py --workers 16 --timeout 8 --max-per-channel 3

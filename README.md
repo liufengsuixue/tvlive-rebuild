@@ -17,7 +17,7 @@
 - `data/channels.json`：更新脚本生成的频道数据
 - `app/src/main/assets/channels.json`：APK 内置的兜底频道数据
 - `tools/channel_templates.json`：需要维护的频道和别名
-- `tools/update_sources.py`：公开源采集、匹配、测速和播放列表检测脚本
+- `tools/update_sources.py`：公开源采集、匹配、测速、播放列表和音视频编码检测脚本
 - `.github/workflows/update-and-build.yml`：每日更新源并构建 APK 的 Actions
 
 ## GitHub 上的工作方式
@@ -68,17 +68,24 @@ git push -u origin main
 
 1. 从多个公开 M3U 源采集地址
 2. 按频道别名匹配央视和卫视
-3. 检测播放列表和首个视频分片
-4. 过滤直接视频分片、录播列表和过于陈旧的节目单
-5. 每个频道保留最多 3 个可用源
-6. 自动提交 `data/channels.json`
-7. 构建新的 Debug APK 并上传 artifact
+3. 检测播放列表和实际视频分片
+4. 使用 `ffprobe` 检查编码，只保留 H.264/HEVC 视频和 AAC/MP3 音频，过滤 MP2 等不兼容源
+5. 过滤直接视频分片、录播列表和过于陈旧的节目单
+6. 每个频道保留最多 3 个可用源
+7. 自动提交 `data/channels.json`
+8. 构建新的 Debug APK 并上传 artifact
 
 也可以在 GitHub 的 `Actions` 页面随时手动运行。
 
 ## 在任意一台电脑上更新
 
-要求：安装 Python 3，并能访问 GitHub 和公开直播源。
+要求：安装 Python 3、FFmpeg（包含 `ffprobe`），并能访问 GitHub 和公开直播源。
+
+如果 `ffprobe` 不在 PATH 中，可指定路径：
+
+```bash
+python tools/update_sources.py --ffprobe "D:/install/ffmpeg/bin/ffprobe.exe"
+```
 
 Windows：
 
