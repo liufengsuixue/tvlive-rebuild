@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: "30 8 * * *"
   workflow_dispatch:
+    inputs:
+      update_sources:
+        description: "是否重新检测并更新频道源"
+        required: false
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
 
 permissions:
   contents: write
@@ -21,9 +30,11 @@ jobs:
           python-version: "3.12"
 
       - name: 安装音视频编码检测工具
+        if: github.event_name != 'workflow_dispatch' || inputs.update_sources != 'false'
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: 更新公开频道源
+        if: github.event_name != 'workflow_dispatch' || inputs.update_sources != 'false'
         run: |
           python tools/update_sources.py --workers 16 --timeout 8 --max-per-channel 3
           cp data/channels.json app/src/main/assets/channels.json
