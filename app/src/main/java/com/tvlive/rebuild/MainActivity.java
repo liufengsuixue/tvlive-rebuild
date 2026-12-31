@@ -2,7 +2,6 @@ package com.tvlive.rebuild;
 
 import android.app.Activity;
 import android.graphics.Color;
-import android.media.MediaPlayer;
 import android.net.Uri;
 import android.os.Bundle;
 import android.view.KeyEvent;
@@ -12,14 +11,16 @@ import android.view.WindowManager;
 import android.widget.BaseAdapter;
 import android.widget.Button;
 import android.widget.ListView;
-import android.widget.MediaController;
 import android.widget.TextView;
-import android.widget.VideoView;
+
+import androidx.media3.common.MediaItem;
+import androidx.media3.common.PlaybackException;
+import androidx.media3.common.Player;
+import androidx.media3.exoplayer.ExoPlayer;
+import androidx.media3.ui.PlayerView;
 
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.List;
-import java.util.Map;
 import java.util.Set;
 
 public class MainActivity extends Activity {
@@ -29,7 +30,8 @@ public class MainActivity extends Activity {
     private Set<String> favorites;
 
     private ListView channelList;
-    private VideoView videoView;
+    private PlayerView playerView;
+    private ExoPlayer player;
     private TextView statusText;
     private Button showAllButton;
     private Button showFavoritesButton;
@@ -56,7 +58,7 @@ public class MainActivity extends Activity {
         visibleChannels = new ArrayList<>(allChannels);
 
         channelList = findViewById(R.id.channelList);
-        videoView = findViewById(R.id.videoView);
+        playerView = findViewById(R.id.playerView);
         statusText = findViewById(R.id.statusText);
         showAllButton = findViewById(R.id.showAllButton);
         showFavoritesButton = findViewById(R.id.showFavoritesButton);
@@ -73,18 +75,24 @@ public class MainActivity extends Activity {
             return true;
         });
 
-        videoView.setMediaController(new MediaController(this));
-        videoView.setOnPreparedListener(mediaPlayer -> {
-            statusText.setVisibility(View.GONE);
-            mediaPlayer.setScreenOnWhilePlaying(true);
-            videoView.start();
-        });
-        videoView.setOnErrorListener((mediaPlayer, what, extra) -> tryNextSource());
-        videoView.setOnCompletionListener(mediaPlayer -> {
-            if (currentChannel != null) {
-                statusText.setText("直播流已断开，正在重连…");
-                statusText.setVisibility(View.VISIBLE);
-                videoView.postDelayed(this::playCurrentSource, 1500);
+        player = new ExoPlayer.Builder(this).build();
+        playerView.setPlayer(player);
+        player.addListener(new Player.Listener() {
+            @Override
+            public void onPlaybackStateChanged(int playbackState) {
+                if (playbackState == Player.STATE_READY) {
+                    statusText.setVisibility(View.GONE);
+                } else if (playbackState == Player.STATE_BUFFERING) {
+                    setStatus("正在缓冲…", false);
+                } else if (playbackState == Player.STATE_ENDED && currentChannel != null) {
+                    setStatus("直播流已断开，正在重连…", false);
+                    playerView.postDelayed(MainActivity.this::playCurrentSource, 1500);
+                }
+            }
+
+            @Override
+            public void onPlayerError(PlaybackException error) {
+                tryNextSource();
             }
         });
 
@@ -175,10 +183,11 @@ public class MainActivity extends Activity {
             return;
         }
         String url = currentChannel.getUrls().get(currentSourceIndex);
-        Map<String, String> headers = new HashMap<>();
-        headers.put("User-Agent", "Mozilla/5.0");
-        videoView.stopPlayback();
-        videoView.setVideoURI(Uri.parse(url), headers);
+        player.stop();
+        player.clearMediaItems();
+        player.setMediaItem(MediaItem.fromUri(Uri.parse(url)));
+        player.prepare();
+        player.play();
     }
 
     private boolean tryNextSource() {
@@ -234,10 +243,10 @@ public class MainActivity extends Activity {
             return true;
         }
         if (keyCode == KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE) {
-            if (videoView.isPlaying()) {
-                videoView.pause();
+            if (player.isPlaying()) {
+                player.pause();
             } else {
-                videoView.start();
+                player.play();
             }
             return true;
         }
@@ -246,7 +255,9 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onDestroy() {
-        videoView.stopPlayback();
+        if (player != null) {
+            player.release();
+        }
         super.onDestroy();
     }
 
