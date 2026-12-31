@@ -26,6 +26,10 @@ SOURCES = [
     "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
     "https://gist.githubusercontent.com/mrx1123/b97f6274b12e935064b96bb493b78b2d/raw/cctv.m3u",
     "https://raw.githubusercontent.com/happyyang5/iptv/main/c.m3u",
+    "https://gitee.com/idsdqr/iptv/raw/master/%E7%94%B5%E8%A7%86%E7%9B%B4%E6%92%AD.m3u",
+    "https://raw.githubusercontent.com/zhangbin0301/iptv2025/master/tv/iptv4.m3u",
+    "https://gist.githubusercontent.com/siumiu1968/b6f1358a2504d228636149de4ca8d5e0/raw/cn_channels.m3u",
+    "https://raw.githubusercontent.com/blacktea1891/M3U8/master/asia.m3u",
 ]
 
 USER_AGENT = "TVLiveRebuild-SourceUpdater/1.1"
@@ -57,7 +61,7 @@ def fetch(url, timeout, max_bytes=8 * 1024 * 1024, byte_range=False):
     url = url.split("|", 1)[0].strip()
     headers = {"User-Agent": USER_AGENT}
     if byte_range:
-        headers["Range"] = "bytes=0-4095"
+        headers["Range"] = f"bytes=0-{max_bytes - 1}"
     request = urllib.request.Request(url, headers=headers)
     started = time.monotonic()
     with urllib.request.urlopen(request, timeout=timeout) as response:
@@ -157,6 +161,8 @@ def probe_media_codecs(ffprobe_path, media_body):
     command = [
         ffprobe_path,
         "-v", "error",
+        "-probesize", "2M",
+        "-analyzeduration", "2M",
         "-show_entries", "stream=codec_type,codec_name",
         "-of", "json",
         "pipe:0",
