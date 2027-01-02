@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:59:21+08:00",
+  "generated_at": "2027-01-02T23:41:52+08:00",
   "source_count": 10,
   "channels": [
     {
@@ -8,8 +8,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV1.png",
       "urls": [
-        "http://204.12.241.18:82/live/cctv1md.m3u8?jsbt=1798822244&jsbk=ddc6d715506f53b309e9bae56893b669&from=cdnwh90",
-        "http://124.165.251.82:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
+        "http://142.54.162.186:88/applive/cctv1md.m3u8?u=20.169.124.66&t=1798904174&k=9baf12331155b96a0b15562c41577fbf&a=cdnwh93",
+        "http://8.138.7.223/so/tool/live/20261201111516_00001.m3u8"
       ]
     },
     {
@@ -19,8 +20,8 @@
       "logo": "https://live.fanmingming.cn/tv/CCTV2.png",
       "urls": [
         "https://play.kankanlive.com/live/1698234898628961.m3u8",
-        "http://204.12.241.18:82/live/cctv2md.m3u8?jsbt=1798822244&jsbk=0aa0ecd014440d117c5929f72e328a91&from=zbdq11",
-        "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
+        "http://142.54.162.26:82/live/cctv2md.m3u8?jsbt=1798904174&jsbk=0607be84b8ab1594ee72a6fa3057681c&from=zbdq6"
       ]
     },
     {
@@ -29,9 +30,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV3.png",
       "urls": [
-        "http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://121.57.88.206:898/hls/3/index.m3u8",
-        "http://119.39.9.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
+        "http://8.138.7.223/so/tool/live/20261201111447_00001.m3u8",
+        "http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0"
       ]
     },
     {
@@ -40,9 +41,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV4.png",
       "urls": [
-        "http://107.150.52.50:82/live/cctv4k.m3u8?jsbt=1798822260&jsbk=308f33cee1867a80cb6814cba10e3283&from=zbdq6",
-        "http://107.150.52.50:82/live/cctv4k.m3u8?jsbt=1798822260&jsbk=308f33cee1867a80cb6814cba10e3283",
-        "http://120.70.60.179:9901/tsfile/live/1012_1.m3u8"
+        "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
+        "https://play.kankanlive.com/live/1698234936258960.m3u8",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8"
       ]
     },
     {
@@ -51,9 +52,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV5.png",
       "urls": [
-        "http://142.54.162.26:82/live/cctv5md.m3u8?jsbt=1798822261&jsbk=7757e7d475082da842f8d98eadd77da0&from=zbdq6",
-        "http://38.49.213.169:8082/live/cctv5p-720p.m3u8?u=172.172.87.72&t=1798822265&k=3dfdbe1832e6d9c42722314f6a7c98a0",
-        "http://120.40.39.246:352/newlive/live/hls/5/live.m3u8"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8",
+        "http://204.12.224.154:82/live/cctv5p.m3u8?jsbt=1798904188&jsbk=d4bd866118ed56d6af82d4f9c0355ee8",
+        "http://107.150.52.50:82/live/cctv5.m3u8?jsbt=1798904188&jsbk=34846eb1a6b4c14a472e9445cc0f8edd&from=zbdq6"
       ]
     },
     {
@@ -62,9 +63,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV6.png",
       "urls": [
-        "http://204.12.241.18:82/live/cctv6md.m3u8?jsbt=1798822275&jsbk=cc8aef25f325ee2e1dc3304e2fa74dc1&from=zbdq11",
-        "http://204.12.241.18:82/live/cctv6md.m3u8?jsbt=1798822275&jsbk=cc8aef25f325ee2e1dc3304e2fa74dc1&from=zbdq7",
-        "http://142.54.162.26:82/live/cctv6md.m3u8?jsbt=1798822269&jsbk=02f477c4e1697bd0be4c73504b5f5868&from=zbdq6"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
+        "http://204.12.241.18:82/live/cctv6md.m3u8?jsbt=1798904192&jsbk=52817fd35fa18bbddc1f82fa202ea55c&from=zbdq11",
+        "http://204.12.241.18:82/live/cctv6md.m3u8?jsbt=1798904191&jsbk=4087108e56e0203e3afbe043d96bc2ce&from=zbdq4"
       ]
     },
     {
@@ -73,9 +74,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV7.png",
       "urls": [
-        "http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://122.136.195.178:8085/hls/7/index.m3u8",
-        "http://219.147.245.238:25480/newlive/live/hls/8/live.m3u8"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8",
+        "http://107.150.39.250:82/live/cctv7.m3u8?jsbt=1798904196&jsbk=52e762e39b72c3d977439858189b3988&from=zbdq6",
+        "http://104.152.209.54:8082/live/cctv7-720p.m3u8?u=20.169.124.66&t=1798904196&k=4bee1a802015184f12372b2fd3db9c76"
       ]
     },
     {
@@ -84,9 +85,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV8.png",
       "urls": [
-        "http://204.12.241.18:82/live/cctv8md.m3u8?jsbt=1798822291&jsbk=c79d4681cc6e8577fdd2df794bccf005&from=cdnwh93",
-        "http://204.12.241.18:82/live/cctv8md.m3u8?jsbt=1798822295&jsbk=6c6ae9151a70a862446ac6ff78a131c2&from=zbdq4",
-        "http://198.204.240.250:82/live/cctv8k.m3u8?jsbt=1798822294&jsbk=fdfed0b959b36bbfc54f860dc85a1738&from=zbdq7"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
+        "http://208.110.70.90:82/live/cctv8.m3u8?jsbt=1798904200&jsbk=2778eb023e49675fb2b4108b3803e44c",
+        "http://204.12.241.18:82/live/cctv8md.m3u8?jsbt=1798904201&jsbk=494ef4e923b158d40031c685a6eebcb6&from=zbdq4"
       ]
     },
     {
@@ -95,9 +96,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV9.png",
       "urls": [
-        "https://play.kankanlive.com/live/1698423397390920.m3u8",
-        "http://192.187.98.98:82/live/cctv9md.m3u8?jsbt=1798822300&jsbk=ff71fc891fd67f92198001808dfc5425&from=zbdq7",
-        "http://124.165.251.82:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=40e0365ee12acde026019378b3270eb0",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8",
+        "http://192.187.98.98:82/live/cctv9md.m3u8?jsbt=1798904206&jsbk=57fe47334fdc7f0d08622cbe76180004"
       ]
     },
     {
@@ -106,8 +107,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV10.png",
       "urls": [
-        "http://124.165.251.82:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://219.147.245.238:25480/newlive/live/hls/11/live.m3u8"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
+        "http://204.12.242.162:82/live/cctv10.m3u8?jsbt=1798904210&jsbk=1a5fc8250639169373e6b8bcca53826c&from=cdnwh89",
+        "http://8.138.7.223/so/tool/live/20261201111447_00009.m3u8"
       ]
     },
     {
@@ -116,9 +118,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV11.png",
       "urls": [
-        "http://69.30.211.138:82/live/cctv11md.m3u8?jsbt=1798822326&jsbk=176443f6e8e798df8c69e52ea9353bf0&from=cdnwh93",
-        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
-        "http://219.147.245.238:25480/newlive/live/hls/12/live.m3u8"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
+        "http://192.187.123.50:82/live/cctv11.m3u8?jsbt=1798904215&jsbk=07b59b5af4949ec82e71b865996543ff&from=cdnwh93",
+        "http://142.54.162.26:82/live/cctv11md.m3u8?jsbt=1798904215&jsbk=1a46502205680d58edec8e7f4768cab4&from=zbdq6"
       ]
     },
     {
@@ -127,9 +129,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV12.png",
       "urls": [
-        "http://63.141.224.162:82/live/cctv12md.m3u8?jsbt=1798711091&jsbk=98137fb0f979447e58186668d6e8d1eb",
-        "http://107.150.32.90:82/live/cctv12md.m3u8?jsbt=1798822341&jsbk=46c3107c6077266d36c8ef5a2fe171c8&from=zbdq6",
-        "http://107.150.32.90:82/live/cctv12md.m3u8?jsbt=1798822340&jsbk=accec97c63d6ef9b952a44b25aec702d"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8",
+        "http://8.138.7.223/so/tool/live/20261201111447_00011.m3u8",
+        "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0"
       ]
     },
     {
@@ -140,7 +142,7 @@
       "urls": [
         "https://epg.pw/stream/5d3d047c64e44d0a24dc33e5700e579457201d2960036b43819bd930a0bb76a7.m3u8",
         "https://event.pull.hebtv.com/jishi/cp1.m3u8",
-        "http://104.152.209.126:8082/live/cctv13-720p.m3u8?u=172.172.87.72&t=1798822350&k=69add788529cf04faa61e79c585e56bb"
+        "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0"
       ]
     },
     {
@@ -150,8 +152,8 @@
       "logo": "https://live.fanmingming.cn/tv/CCTV14.png",
       "urls": [
         "https://event.pull.hebtv.com/jishi/cp2.m3u8",
-        "http://63.141.224.162:82/live/cctv14md.m3u8?jsbt=1798709872&jsbk=c515f1ea3313c5997f9f0fa71068d214&from=zbdq5",
-        "http://63.141.224.162:82/live/cctv14md.m3u8?jsbt=1798822355&jsbk=3b31996ba8248d64e93c5b5117f0be0c&from=zbdq5"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
+        "http://63.141.224.162:82/live/cctv14md.m3u8?jsbt=1798709872&jsbk=c515f1ea3313c5997f9f0fa71068d214&from=zbdq5"
       ]
     },
     {
@@ -160,9 +162,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV15.png",
       "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
         "http://63.141.224.162:82/live/cctv15md.m3u8?jsbt=1798711094&jsbk=dba040845964888beb50932069be5f52&from=zbdq5",
-        "http://63.141.224.162:82/live/cctv15md.m3u8?jsbt=1798822358&jsbk=3bd1cf4a3b900bb7e7ca7c6cf7b5323f&from=zbdq5",
-        "http://124.165.251.82:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://122.136.195.178:8085/hls/15/index.m3u8"
       ]
     },
     {
@@ -172,8 +174,8 @@
       "logo": "https://live.fanmingming.cn/tv/CCTV16.png",
       "urls": [
         "https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8",
-        "http://107.150.52.50:82/live/cctv16.m3u8?jsbt=1798822367&jsbk=3e60040a29a7d78ca8e4f26abf9e07c4&from=zbdq6",
-        "http://204.12.207.154:88/applive/cctv16.m3u8?u=172.172.87.72&t=1798822369&k=11b6ad4c64c996fe462d1df204831c78&a=zbdq4"
+        "http://192.187.98.98:82/live/cctv16md.m3u8?jsbt=1798904237&jsbk=e8f002ee5e8617f5db4edbe7397a704a",
+        "http://173.208.164.58:82/live/cctv16.m3u8?jsbt=1798904237&jsbk=977024d3f8908144907e2a22397f8ae2&from=cdnwh93"
       ]
     },
     {
@@ -182,8 +184,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV17.png",
       "urls": [
-        "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8",
-        "http://122.136.195.178:8085/hls/17/index.m3u8"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8",
+        "http://8.138.7.223/so/tool/live/20261201111447_00015.m3u8",
+        "http://113.195.172.192:1808/hls/42/index.m3u8"
       ]
     },
     {
@@ -193,8 +196,8 @@
       "logo": "https://live.fanmingming.cn/tv/CCTV4K.png",
       "urls": [
         "http://173.208.169.50:82/live/cctv4ka.m3u8?jsbt=1798709874&jsbk=90d5ff7033fa4ac222a669d519a49a76&from=zbdq6",
-        "http://192.187.124.34:88/applive/cctv4ka.m3u8?u=172.172.87.72&t=1798822377&k=4d4577b1bb376382dfb8f150f3b441b1&a=zbdq6",
-        "http://204.12.221.218:82/live/cctv4k.m3u8?jsbt=1798822377&jsbk=971dd3b67fee0585536db0fc410723c0&from=zbdq4"
+        "http://107.150.52.50:82/live/cctv4k.m3u8?jsbt=1798904244&jsbk=faab6c3f613bc112c63f4cc31086c92f",
+        "http://104.152.209.49:8082/live/cctv4k-720p.m3u8?u=20.169.124.66&t=1798904244&k=03e8209e60553bfad7428241c664e599"
       ]
     },
     {
@@ -203,9 +206,9 @@
       "category": "央视",
       "logo": "https://live.fanmingming.cn/tv/CCTV5+.png",
       "urls": [
-        "http://124.228.160.201:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://192.187.98.98:82/live/cctv5pmd.m3u8?jsbt=1798822378&jsbk=b21a0a2e2ce797a060c7b90acd0ad5d1",
-        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8"
+        "http://192.187.98.98:82/live/cctv5pmd.m3u8?jsbt=1798904245&jsbk=9827cfb1e5cc895229e58b52fedddf26",
+        "http://142.54.168.234:88/applive/cctv5p.m3u8?u=20.169.124.66&t=1798904245&k=1491483391dbfcbdef6d660579a8d604&a=zbdq6",
+        "http://124.165.251.82:85/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0"
       ]
     },
     {
@@ -214,8 +217,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/北京卫视.png",
       "urls": [
-        "http://204.12.221.218:82/live/bjws.m3u8?jsbt=1798822382&jsbk=d865893442608302482dbe3e6a67e377&from=cdnwh89",
-        "http://173.208.251.42:88/applive/bjws.m3u8?u=172.172.87.72&t=1798822382&k=3fddd6fd6730006af22b888e33a436f0&a=zbdq7"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8",
+        "http://204.12.221.218:82/live/bjws.m3u8?jsbt=1798904247&jsbk=3d802279e8317008e5030c2cbb284ec1&from=zbdq4",
+        "http://69.30.254.58:82/live/bjws.m3u8?jsbt=1798904247&jsbk=d78e8f93fbbdf54ca69bdc758a535155&from=zbdq7"
       ]
     },
     {
@@ -225,7 +229,8 @@
       "logo": "https://live.fanmingming.cn/tv/天津卫视.png",
       "urls": [
         "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8",
-        "http://113.26.251.182:8009/hls/40/index.m3u8"
+        "http://63.141.250.98:82/live/tjws.m3u8?jsbt=1798904254&jsbk=a7aa808cc2b8a5db2af097c035581cda&from=zbdq5",
+        "http://8.138.7.223/so/tool/live/20261205082241_00018.m3u8"
       ]
     },
     {
@@ -234,9 +239,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/河北卫视.png",
       "urls": [
-        "http://69.30.251.138:88/applive/hews.m3u8?u=172.172.87.72&t=1798822394&k=ec325953cc0baa4d65e67f534c06092d&a=zbdq6",
-        "http://204.12.224.154:82/live/hews.m3u8?jsbt=1798822393&jsbk=f0040bbc10f3cfa1e4085bfbe69aa9ad",
-        "http://63.141.250.98:82/live/hews.m3u8?jsbt=1798822393&jsbk=dfd3fa792b6c51532bcf15fe8927bec9&from=zbdq5"
+        "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8",
+        "http://204.12.224.154:82/live/hews.m3u8?jsbt=1798904269&jsbk=b1337d45e68c164cae5a777271eaa649"
       ]
     },
     {
@@ -245,9 +250,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/山西卫视.png",
       "urls": [
-        "http://204.12.207.154:88/applive/sxws.m3u8?u=172.172.87.72&t=1798822398&k=2188e8d0f9d03e7b24cbeb248eaff0a2&a=zbdq7",
-        "http://204.12.207.154:88/applive/sxws.m3u8?u=172.172.87.72&t=1798822398&k=2188e8d0f9d03e7b24cbeb248eaff0a2&a=cdnwh89",
-        "http://204.12.207.154:88/applive/sxws.m3u8?u=172.172.87.72&t=1798822398&k=2188e8d0f9d03e7b24cbeb248eaff0a2&a=zbdq4"
+        "https://livehhhttps.sxrtv.com/lsdream/q8RVWgs/1000/x1sq9R0.m3u8",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8",
+        "http://192.187.126.162:82/live/sxws.m3u8?jsbt=1798904275&jsbk=1de00011a36ad08b079b5d96cc5019af&from=zbdq6"
       ]
     },
     {
@@ -257,7 +262,7 @@
       "logo": "https://live.fanmingming.cn/tv/内蒙古卫视.png",
       "urls": [
         "http://8.138.7.223/so/tool/live/20261201111421_00011.m3u8",
-        "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8"
       ]
     },
     {
@@ -266,9 +271,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/辽宁卫视.png",
       "urls": [
-        "http://204.12.230.74:88/applive/lnws.m3u8?u=172.172.87.72&t=1798822412&k=7aba712233534bb1ca6ca305c5106c53&a=zbdq7",
-        "http://204.12.230.74:88/applive/lnws.m3u8?u=172.172.87.72&t=1798822413&k=b92d2ba3123a905c427223a0c2aa402c&a=zbdq6",
-        "http://204.12.230.74:88/applive/lnws.m3u8?u=172.172.87.72&t=1798822413&k=b92d2ba3123a905c427223a0c2aa402c&a=zbdq5"
+        "http://204.12.230.74:82/live/lnws.m3u8?jsbt=1798904287&jsbk=f0187b8d8bdf232f00699d2f42a446e7",
+        "http://204.12.230.74:88/applive/lnws.m3u8?u=20.169.124.66&t=1798904286&k=473bd2c4f27395a8e01afdcf475aab75&a=zbdq6",
+        "http://204.12.230.74:88/applive/lnws.m3u8?u=20.169.124.66&t=1798904286&k=473bd2c4f27395a8e01afdcf475aab75&a=zbdq4"
       ]
     },
     {
@@ -277,6 +282,7 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/吉林卫视.png",
       "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8",
         "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8"
       ]
     },
@@ -285,7 +291,10 @@
       "name": "黑龙江卫视",
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/黑龙江卫视.png",
-      "urls": []
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8"
+      ]
     },
     {
       "id": "dragon-tv",
@@ -293,9 +302,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/东方卫视.png",
       "urls": [
-        "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-        "http://69.30.246.194:82/live/dfws.m3u8?jsbt=1798822436&jsbk=9c32f8b947ae7ad8ecf3cffa6d1ae21b&from=cdnwh89",
-        "http://208.110.86.66:82/live/dfws.m3u8?jsbt=1798822436&jsbk=703dcb1e68b8126831012f401840469a"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8",
+        "http://208.110.86.66:82/live/dfws.m3u8?jsbt=1798904315&jsbk=d8916df82e5a800b9052c36a3fb67c9a",
+        "http://208.110.86.66:82/live/dfws.m3u8?jsbt=1798904314&jsbk=b1c017796ca43634067a388c74076952"
       ]
     },
     {
@@ -304,7 +313,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/江苏卫视.png",
       "urls": [
-        "http://113.26.251.182:8009/hls/31/index.m3u8"
+        "http://208.110.86.66:82/live/jsws.m3u8?jsbt=1798904318&jsbk=ec11521f439c4db340e7bc09f1fb9a02",
+        "http://208.110.86.66:82/live/jsws.m3u8?jsbt=1798904318&jsbk=ec11521f439c4db340e7bc09f1fb9a02&from=cdnwh89",
+        "http://208.110.86.66:82/live/jsws.m3u8?jsbt=1798904318&jsbk=ec11521f439c4db340e7bc09f1fb9a02&from=zbdq5"
       ]
     },
     {
@@ -314,7 +325,7 @@
       "logo": "https://live.fanmingming.cn/tv/浙江卫视.png",
       "urls": [
         "https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8",
-        "http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798819415-016b202d1b5ef200569b04042a0763fd-0-80ae4b434f3a9ecc246c85427022ee0f",
+        "http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798902338-0caf2239a9e333f53c09c0ced02e9e11-0-c09e95ed32098f7a5a385d73854b8e72",
         "http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8"
       ]
     },
@@ -324,7 +335,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/安徽卫视.png",
       "urls": [
-        "http://204.12.221.218:82/live/ahws.m3u8?jsbt=1798822459&jsbk=db0319db88615f9d85fefb6164c0efcc&from=cdnwh89"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8",
+        "http://204.12.221.218:82/live/ahws.m3u8?jsbt=1798904324&jsbk=4b0132986f6989bda04a5ae5901b4693&from=cdnwh89",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8"
       ]
     },
     {
@@ -335,7 +348,7 @@
       "urls": [
         "https://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
         "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8",
-        "http://204.12.221.218:82/live/dnws.m3u8?jsbt=1798822465&jsbk=406ccf0f06efe38beff6948b9bf00633&from=cdnwh89"
+        "http://63.141.250.98:82/live/dnws.m3u8?jsbt=1798904329&jsbk=b5074f23cd7ba9dbed88b2259d513756&from=zbdq5"
       ]
     },
     {
@@ -344,9 +357,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/江西卫视.png",
       "urls": [
-        "http://69.30.251.138:88/applive/jxws.m3u8?u=172.172.87.72&t=1798822477&k=b0eb464cb42514dba33f638d631b7176&a=zbdq6",
-        "http://69.30.251.138:88/applive/jxws.m3u8?u=172.172.87.72&t=1798822476&k=9a69f5af37dc0cec09fbd5a1734c04bc&a=zbdq4",
-        "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8",
+        "http://69.30.251.138:88/applive/jxws.m3u8?u=20.169.124.66&t=1798904337&k=ea3233f5e3a2a248d87c537319ee623d&a=zbdq5",
+        "http://107.150.35.234:88/applive/102.m3u8?u=20.169.124.66&t=1798904336&k=028c38db35dfdd5a9df316de17a14105&a=cdnwh89"
       ]
     },
     {
@@ -356,8 +369,8 @@
       "logo": "https://live.fanmingming.cn/tv/山东卫视.png",
       "urls": [
         "http://221.14.142.118:9003/hls/28/index.m3u8",
-        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8",
-        "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8"
+        "http://222.90.21.30:9901/hls/26/index.m3u8",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8"
       ]
     },
     {
@@ -366,7 +379,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/河南卫视.png",
       "urls": [
-        "http://59.37.89.182/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=afa40a5dbdfba20f9f42a1cad7997e06&wsTime=1798833869&wsSession=0cfc145a24ffc9f9ba571871-179881946945560&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168186569293129486"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8",
+        "http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=50fb1a345f5af4a8b5bc91b387f5b34f&wsTime=1798916792"
       ]
     },
     {
@@ -385,7 +400,8 @@
       "logo": "https://live.fanmingming.cn/tv/湖南卫视.png",
       "urls": [
         "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-        "http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8"
+        "http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8",
+        "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8"
       ]
     },
     {
@@ -403,8 +419,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/广西国际.png",
       "urls": [
-        "https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8",
-        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8",
+        "http://69.30.226.42:82/live/gxws.m3u8?jsbt=1798904355&jsbk=30a844d9efe410ab7d385dbd88a29069",
+        "http://69.30.226.42:82/live/gxws.m3u8?jsbt=1798904355&jsbk=30a844d9efe410ab7d385dbd88a29069&from=zbdq6"
       ]
     },
     {
@@ -423,8 +440,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/重庆卫视.png",
       "urls": [
-        "http://63.141.250.98:82/live/cqws.m3u8?jsbt=1798822547&jsbk=8384f320f423d9f0db16e743cdabea65",
-        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8",
+        "http://63.141.250.98:82/live/cqws.m3u8?jsbt=1798904362&jsbk=7a4205797d44f0fb0dfd27365a23d8a5",
+        "http://63.141.250.98:82/live/cqws.m3u8?jsbt=1798904362&jsbk=7a4205797d44f0fb0dfd27365a23d8a5&from=zbdq5"
       ]
     },
     {
@@ -433,7 +451,8 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/四川卫视.png",
       "urls": [
-        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8",
+        "http://192.187.124.34:88/applive/scws4k.m3u8?u=20.169.124.66&t=1798904365&k=02b9800cbd3a153ea647ed862c37fc4b&a=zbdq4"
       ]
     },
     {
@@ -442,7 +461,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/贵州卫视.png",
       "urls": [
-        "http://222.169.85.8:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8",
+        "http://204.12.230.74:88/applive/gzws.m3u8?u=20.169.124.66&t=1798904369&k=2635f5c2c8b633074eb2e5081fbff87c&a=zbdq4",
+        "http://204.12.230.74:88/applive/gzws.m3u8?u=20.169.124.66&t=1798904369&k=2635f5c2c8b633074eb2e5081fbff87c&a=cdnwh89"
       ]
     },
     {
@@ -451,7 +472,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/云南卫视.png",
       "urls": [
-        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8"
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8",
+        "http://69.197.135.170:82/live/ynws.m3u8?jsbt=1798904372&jsbk=02dc4ba1b91a8b41f03520bed9186102",
+        "http://192.187.126.162:82/live/ynws.m3u8?jsbt=1798904373&jsbk=ecdb254fec3800ed33a4288c40850928&from=zbdq7"
       ]
     },
     {
@@ -460,7 +483,8 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/西藏卫视.png",
       "urls": [
-        "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8"
+        "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8"
       ]
     },
     {
@@ -469,9 +493,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/陕西卫视.png",
       "urls": [
-        "http://69.197.181.106:88/applive/102.m3u8?u=172.172.87.72&t=1798822581&k=804ce60b5544c60671cad99039064bd1&a=tvzb0007",
-        "http://113.26.251.182:8009/hls/34/index.m3u8",
-        "http://stream.snrtv.com/sxbc-star-bdxzAM.m3u8"
+        "http://204.12.207.154:82/live/sxws.m3u8?jsbt=1798904378&jsbk=d2a78a3fc62a3002bb35034dc0f6b5f0",
+        "http://192.187.126.162:82/live/snws.m3u8?jsbt=1798904379&jsbk=f0763a3f712f68b650bff500819791b7&from=zbdq5",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8"
       ]
     },
     {
@@ -481,8 +505,8 @@
       "logo": "https://live.fanmingming.cn/tv/甘肃卫视.png",
       "urls": [
         "https://live.gstv.com.cn/live/oxfhvoy.m3u8",
-        "http://204.12.230.74:88/applive/gsws.m3u8?u=172.172.87.72&t=1798822588&k=747ac81a5110771d9d5c000e46e6dce6&a=cdnwh89",
-        "http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0"
+        "http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8"
       ]
     },
     {
@@ -491,9 +515,9 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/青海卫视.png",
       "urls": [
-        "http://192.187.126.162:82/live/qhws.m3u8?jsbt=1798822595&jsbk=1175bfe7963a1b290f113148cb5e7e1f&from=zbdq7",
-        "http://107.150.60.122:88/applive/qhws.m3u8?u=172.172.87.72&t=1798822596&k=7a6e5c36dfd020d4de7b2780a385311e&a=zbdq6",
-        "http://204.12.221.218:82/live/qhws.m3u8?jsbt=1798822596&jsbk=e1ce53aca8f070d7870729dbdcb43392&from=zbdq4"
+        "http://204.12.221.218:82/live/qhws.m3u8?jsbt=1798904392&jsbk=7171f828daa64f904edf2b7b8105bcd3",
+        "http://192.187.126.162:82/live/qhws.m3u8?jsbt=1798904392&jsbk=50813eb5a67a8f5d3896a2cee89835a3&from=zbdq7",
+        "http://107.150.60.122:88/applive/qhws.m3u8?u=20.169.124.66&t=1798904391&k=b08d94c2649c11eb2130bfa18b879704&a=zbdq6"
       ]
     },
     {
@@ -502,6 +526,8 @@
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/宁夏卫视.png",
       "urls": [
+        "http://192.187.126.162:82/live/nxws.m3u8?jsbt=1798904394&jsbk=3cdaf0c58afc9be0121983c3b0a808e8&from=zbdq6",
+        "http://192.187.126.162:82/live/nxws.m3u8?jsbt=1798904394&jsbk=3cdaf0c58afc9be0121983c3b0a808e8&from=zbdq5",
         "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8"
       ]
     },
@@ -512,8 +538,8 @@
       "logo": "https://live.fanmingming.cn/tv/新疆卫视.png",
       "urls": [
         "https://live.wjyanghu.com/live/CH1.m3u8",
-        "http://119.62.24.75:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://222.169.85.8:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://69.30.196.146:82/live/xjws.m3u8?jsbt=1798904400&jsbk=1f3e8e0ae3555f3867bf2323280cf057&from=zbdq5",
+        "http://119.62.24.75:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0"
       ]
     },
     {
@@ -521,11 +547,7 @@
       "name": "深圳卫视",
       "category": "卫视",
       "logo": "https://live.fanmingming.cn/tv/深圳卫视.png",
-      "urls": [
-        "http://173.208.211.242:82/live/szws.m3u8?jsbt=1798822611&jsbk=bb16d33b96a253b22bcacbbdf2310234&from=cdnwh89",
-        "http://192.187.124.34:88/applive/szws4k.m3u8?u=172.172.87.72&t=1798822610&k=70ba3c9af69965f1407647128d948cdb&a=cdnwh89",
-        "http://192.187.124.34:82/live/szws4k.m3u8?jsbt=1798822611&jsbk=624fc628e3b13c4bd533809886870433"
-      ]
+      "urls": []
     },
     {
       "id": "phoenix-chinese",
